@@ -1,0 +1,46 @@
+{
+  "nombreCargamento": "Cargamento Prueba Ciudad - Turno Matutino",
+  "fechaExportacion": "2026-12-08T14:30:00Z",
+  "paquetes": [
+    {
+      "id": 1001,
+      "pesoKg": 4.5,
+      "claseClave": "Urgente",
+      "estado": "Asignado",
+      "ruta": "UBI-01",
+      "origen": "ALM-01"
+    },
+    {
+      "id": 2001,
+      "pesoKg": 6.75,
+      "claseClave": "Express",
+      "estado": "Asignado",
+      "ruta": "UBI-02",
+      "origen": "ALM-01"
+    },
+    {
+      "id": 2002,
+      "pesoKg": 14.2,
+      "claseClave": "Fragil",
+      "estado": "Asignado",
+      "ruta": "UBI-03",
+      "origen": "ALM-02"
+    },
+    {
+      "id": 2003,
+      "pesoKg": 21.0,
+      "claseClave": "Estandar",
+      "estado": "Asignado",
+      "ruta": "UBI-04",
+      "origen": "ALM-02"
+    },
+    {
+      "id": 2004,
+      "pesoKg": 3.4,
+      "claseClave": "Urgente",
+      "estado": "Asignado",
+      "ruta": "UBI-07",
+      "origen": "ALM-01"
+    }
+  ]
+}
